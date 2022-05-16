@@ -6,4 +6,4 @@ Sprint 4 Roles:
 * Mischa Gideonse - Tracker.
 * Quinten van Hoegee - On-site customer.
 
-[Click here to open the Onedrive](https://myhz.sharepoint.com/:f:/r/teams/DSAI/Shared%20Documents/General) 
+[Click here to open the Onedrive](https://myhz.sharepoint.com/teams/DataDrivenDecisionMaking-Team1/Shared%20Documents/Forms/AllItems.aspx) 
